@@ -1,6 +1,4 @@
-# Documentation revised with OpenAI Codex, 6 December 2026.
-# Comments/docstrings only; executable AST verified against the repository baseline.
-# ChatGPT assisted implementation; verify and acknowledge assistance accurately.
+
 
 from pathlib import Path
 import os, sys, zipfile, hashlib, importlib.metadata
@@ -40,7 +38,7 @@ print('Project folder:', Path.cwd())
 
 
 # %%
-# Verify original data snapshots.
+
 EXPECTED_SHA256 = {'dft-road-casualty-statistics-collision-2024.csv': '32a78f4662e309160f37b1ea2b82017e85e07b62a022d680da7140e88706a17c', 'dft-road-casualty-statistics-collision-2025.csv': 'e699c19bdb82e47e449b6f3381ac87631865f6a31cef118c9955ba80ca870e2b', 'dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx': '51b08606ef3dad1ae5d4c8726241b022fc8e4bbdc910ef0e5cc2fb92b054fc12', 'dft-road-casualty-statistics-vehicle-2024.csv': '1a60f65f07a44454bc03c63b35d6741f41c9dfbb05a26753406aef8bff4ae6cd', 'dft-road-casualty-statistics-vehicle-2025.csv': 'f1c14a413db6e6aee839d98b5d910535a0654119cdc9f9bbccfc6e408542e498'}
 for name, expected in EXPECTED_SHA256.items():
     with (Path('data')/name).open('rb') as stream:
