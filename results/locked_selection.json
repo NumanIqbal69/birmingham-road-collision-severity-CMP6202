@@ -1,0 +1,11 @@
+{
+  "winner": "XGBoost|1|1|enriched",
+  "thresholds": {
+    "XGBoost|1|1|enriched": 0.4099999999999999,
+    "Gradient boosting|1|1|enriched": 0.42999999999999994,
+    "Random forest|1|0|enriched": 0.15999999999999998,
+    "Decision tree|1|1|enriched": 0.36999999999999994,
+    "Logistic regression|1|0|enriched": 0.05,
+    "Dummy|0|0|enriched": 0.5
+  }
+}

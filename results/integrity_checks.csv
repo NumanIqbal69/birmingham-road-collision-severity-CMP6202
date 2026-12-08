@@ -1,0 +1,24 @@
+check,passed
+Severity codebook,True
+2024 unique collision keys,True
+2024 unique vehicle keys,True
+2024 valid labels,True
+2024 date consistency,True
+2024 vehicle count agreement,True
+2025 unique collision keys,True
+2025 unique vehicle keys,True
+2025 valid labels,True
+2025 date consistency,True
+2025 vehicle count agreement,True
+Cross-year unique collision keys,True
+Cross-year unique vehicle keys,True
+Strict chronological holdout,True
+Forward fold 2024-07-01,True
+Forward fold 2024-10-01,True
+Forward fold 2025-01-01,True
+Forward fold 2025-04-01,True
+One row per collision,True
+No outcome or IDs in feature matrix,True
+Finite bounded holdout scores,True
+Confusion matrices sum to holdout size,True
+Identical OOF rows,True

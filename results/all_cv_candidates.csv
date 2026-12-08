@@ -1,0 +1,30 @@
+candidate,model,setting,weighted,scope,mean_ap,sd_ap,mean_roc_auc,params
+XGBoost|1|1|enriched,XGBoost,1,True,enriched,0.3053647617213001,0.0518695188531387,0.6545434776013241,"{""n_estimators"": 100, ""max_depth"": 2, ""learning_rate"": 0.05, ""reg_lambda"": 5}"
+Gradient boosting|1|1|enriched,Gradient boosting,1,True,enriched,0.30321627941279344,0.055622064175046046,0.6474056415693477,"{""n_estimators"": 80, ""learning_rate"": 0.05, ""max_depth"": 2, ""min_samples_leaf"": 10}"
+Random forest|1|0|enriched,Random forest,1,False,enriched,0.30294559409639304,0.03301676228817367,0.6387867639509143,"{""max_depth"": 8, ""min_samples_leaf"": 5}"
+XGBoost|1|0|enriched,XGBoost,1,False,enriched,0.3005918300148964,0.04134957722756213,0.6566624993649701,"{""n_estimators"": 100, ""max_depth"": 2, ""learning_rate"": 0.05, ""reg_lambda"": 5}"
+Gradient boosting|1|0|enriched,Gradient boosting,1,False,enriched,0.29668497023700535,0.051167806673660554,0.6557043448984864,"{""n_estimators"": 80, ""learning_rate"": 0.05, ""max_depth"": 2, ""min_samples_leaf"": 10}"
+XGBoost|0|0|enriched,XGBoost,0,False,enriched,0.2861413505475385,0.0327396619541033,0.6236536672170818,"{""n_estimators"": 80, ""max_depth"": 3, ""learning_rate"": 0.1}"
+Random forest|1|1|enriched,Random forest,1,True,enriched,0.2848523763600222,0.02202879714636946,0.6184295900944828,"{""max_depth"": 8, ""min_samples_leaf"": 5}"
+XGBoost|0|1|enriched,XGBoost,0,True,enriched,0.27815822386955524,0.031775199325005575,0.6143083161109486,"{""n_estimators"": 80, ""max_depth"": 3, ""learning_rate"": 0.1}"
+Gradient boosting|0|0|enriched,Gradient boosting,0,False,enriched,0.2761441278202489,0.04238402077769522,0.6236914104682059,{}
+Decision tree|1|1|enriched,Decision tree,1,True,enriched,0.2698351549721421,0.06572512938330366,0.6260696961938301,"{""max_depth"": 4, ""min_samples_leaf"": 15}"
+Logistic regression|1|0|enriched,Logistic regression,1,False,enriched,0.26924465486662064,0.03876853908353499,0.6010709779237046,"{""C"": 0.1}"
+Logistic regression|1|1|enriched,Logistic regression,1,True,enriched,0.267798467462415,0.03522414957965021,0.5971345621043347,"{""C"": 0.1}"
+Gradient boosting|0|1|enriched,Gradient boosting,0,True,enriched,0.2656880686924967,0.04716799274107122,0.6067844057848719,{}
+Decision tree|1|0|enriched,Decision tree,1,False,enriched,0.26422382064546623,0.04438637510385442,0.6296123664498245,"{""max_depth"": 4, ""min_samples_leaf"": 15}"
+Logistic regression|0|0|enriched,Logistic regression,0,False,enriched,0.26283624325003674,0.03518075801974201,0.5899084169027935,{}
+Logistic regression|0|1|enriched,Logistic regression,0,True,enriched,0.26206529064188067,0.030707188881293552,0.5868256840262541,{}
+Random forest|0|0|enriched,Random forest,0,False,enriched,0.2456260416894131,0.034902133400742885,0.5843212629475887,{}
+Random forest|0|1|enriched,Random forest,0,True,enriched,0.24464797772271196,0.03882702836963803,0.5873142491288764,{}
+Logistic regression|1|0|context,Logistic regression,1,False,context,0.23899009118394676,0.028696162020100724,0.5585238496265089,"{""C"": 0.1}"
+Logistic regression|1|1|context,Logistic regression,1,True,context,0.2376517650116175,0.024856298470779817,0.5594281357472408,"{""C"": 0.1}"
+Logistic regression|0|0|context,Logistic regression,0,False,context,0.2309427531898101,0.02057565988829918,0.553859962654849,{}
+Logistic regression|0|1|context,Logistic regression,0,True,context,0.23025372364419472,0.020929269998182287,0.5536535926546281,{}
+Gradient boosting|1|0|context,Gradient boosting,1,False,context,0.22566921524724673,0.03779463416624497,0.5337666620714079,"{""n_estimators"": 80, ""learning_rate"": 0.05, ""max_depth"": 2, ""min_samples_leaf"": 10}"
+Gradient boosting|1|1|context,Gradient boosting,1,True,context,0.22317312548764612,0.0381084851965701,0.5321582842362189,"{""n_estimators"": 80, ""learning_rate"": 0.05, ""max_depth"": 2, ""min_samples_leaf"": 10}"
+Gradient boosting|0|1|context,Gradient boosting,0,True,context,0.20843828532111142,0.028730939646346057,0.527776101262833,{}
+Gradient boosting|0|0|context,Gradient boosting,0,False,context,0.20481784244801965,0.03176120789521525,0.5313035056003526,{}
+Decision tree|0|1|enriched,Decision tree,0,True,enriched,0.19157971368905785,0.043975309549145476,0.5176293262747333,{}
+Decision tree|0|0|enriched,Decision tree,0,False,enriched,0.18945028485459764,0.04002647767831993,0.512358813191281,{}
+Dummy|0|0|enriched,Dummy,0,False,enriched,0.185033225446854,0.04158617922851107,0.5,{}

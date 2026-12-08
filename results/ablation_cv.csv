@@ -1,0 +1,9 @@
+candidate,model,setting,weighted,scope,mean_ap,sd_ap,mean_roc_auc,params
+Gradient boosting|1|1|enriched,Gradient boosting,1,True,enriched,0.30321627941279344,0.055622064175046046,0.6474056415693477,"{""n_estimators"": 80, ""learning_rate"": 0.05, ""max_depth"": 2, ""min_samples_leaf"": 10}"
+Gradient boosting|1|0|enriched,Gradient boosting,1,False,enriched,0.29668497023700535,0.051167806673660554,0.6557043448984864,"{""n_estimators"": 80, ""learning_rate"": 0.05, ""max_depth"": 2, ""min_samples_leaf"": 10}"
+Logistic regression|1|0|enriched,Logistic regression,1,False,enriched,0.26924465486662064,0.03876853908353499,0.6010709779237046,"{""C"": 0.1}"
+Logistic regression|1|1|enriched,Logistic regression,1,True,enriched,0.267798467462415,0.03522414957965021,0.5971345621043347,"{""C"": 0.1}"
+Logistic regression|1|0|context,Logistic regression,1,False,context,0.23899009118394676,0.028696162020100724,0.5585238496265089,"{""C"": 0.1}"
+Logistic regression|1|1|context,Logistic regression,1,True,context,0.2376517650116175,0.024856298470779817,0.5594281357472408,"{""C"": 0.1}"
+Gradient boosting|1|0|context,Gradient boosting,1,False,context,0.22566921524724673,0.03779463416624497,0.5337666620714079,"{""n_estimators"": 80, ""learning_rate"": 0.05, ""max_depth"": 2, ""min_samples_leaf"": 10}"
+Gradient boosting|1|1|context,Gradient boosting,1,True,context,0.22317312548764612,0.0381084851965701,0.5321582842362189,"{""n_estimators"": 80, ""learning_rate"": 0.05, ""max_depth"": 2, ""min_samples_leaf"": 10}"

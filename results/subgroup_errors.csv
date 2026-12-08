@@ -1,0 +1,16 @@
+feature,group,n,positives,tp,fn,recall
+speed_limit,20,126,25,22,3,0.88
+speed_limit,30,970,208,182,26,0.875
+speed_limit,40,72,14,12,2,0.8571428571428571
+speed_limit,50,7,1,0,1,
+speed_limit,60,1,0,0,0,
+speed_limit,70,7,2,2,0,
+light_conditions,Darkness - lights lit,436,108,100,8,0.9259259259259259
+light_conditions,Darkness - lights unlit,10,1,1,0,
+light_conditions,Darkness - no lighting,8,2,2,0,
+light_conditions,Daylight,712,134,110,24,0.8208955223880597
+light_conditions,Missing / unknown,17,5,5,0,
+cycle_involved,0,1101,230,198,32,0.8608695652173913
+cycle_involved,1,82,20,20,0,1.0
+motorcycle_involved,0,1105,231,199,32,0.8614718614718615
+motorcycle_involved,1,78,19,19,0,1.0

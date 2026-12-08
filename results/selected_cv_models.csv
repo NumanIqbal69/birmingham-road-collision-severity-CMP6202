@@ -1,0 +1,7 @@
+candidate,model,setting,weighted,scope,mean_ap,sd_ap,mean_roc_auc,params
+XGBoost|1|1|enriched,XGBoost,1,True,enriched,0.3053647617213001,0.0518695188531387,0.6545434776013241,"{""n_estimators"": 100, ""max_depth"": 2, ""learning_rate"": 0.05, ""reg_lambda"": 5}"
+Gradient boosting|1|1|enriched,Gradient boosting,1,True,enriched,0.30321627941279344,0.055622064175046046,0.6474056415693477,"{""n_estimators"": 80, ""learning_rate"": 0.05, ""max_depth"": 2, ""min_samples_leaf"": 10}"
+Random forest|1|0|enriched,Random forest,1,False,enriched,0.30294559409639304,0.03301676228817367,0.6387867639509143,"{""max_depth"": 8, ""min_samples_leaf"": 5}"
+Decision tree|1|1|enriched,Decision tree,1,True,enriched,0.2698351549721421,0.06572512938330366,0.6260696961938301,"{""max_depth"": 4, ""min_samples_leaf"": 15}"
+Logistic regression|1|0|enriched,Logistic regression,1,False,enriched,0.26924465486662064,0.03876853908353499,0.6010709779237046,"{""C"": 0.1}"
+Dummy|0|0|enriched,Dummy,0,False,enriched,0.185033225446854,0.04158617922851107,0.5,{}
